@@ -1,0 +1,52 @@
+{
+  "full_features": {
+    "auc": 0.9794210426954089,
+    "accuracy": 0.9812384259259259
+  },
+  "initial_margin_only": {
+    "auc": 0.6961896056321073,
+    "accuracy": 0.8878703703703704
+  },
+  "activation_rate_only": {
+    "auc": 0.5066269816092948,
+    "accuracy": 0.8878703703703704
+  },
+  "full_features_gbdt": {
+    "auc": 0.9862814605287645,
+    "accuracy": 0.9832638888888889
+  },
+  "leave_one_source_out": {
+    "abs": {
+      "auc": 0.9714793433002857,
+      "accuracy": 0.9745138888888889
+    },
+    "breast_cancer": {
+      "auc": 0.97110222179808,
+      "accuracy": 0.978125
+    },
+    "diabetes": {
+      "auc": 0.9756693379785865,
+      "accuracy": 0.9796527777777778
+    },
+    "quadratic": {
+      "auc": 0.9899362153688406,
+      "accuracy": 0.9814583333333333
+    },
+    "sine": {
+      "auc": 0.9918135282035719,
+      "accuracy": 0.9926388888888888
+    },
+    "wine": {
+      "auc": 0.978670762130358,
+      "accuracy": 0.9809027777777778
+    }
+  },
+  "width_transfer_8_to_16": {
+    "auc": 0.9800100455686848,
+    "accuracy": 0.9828298611111111
+  },
+  "optimiser_transfer_adam2": {
+    "auc": 0.9814439884017232,
+    "accuracy": 0.9714583333333333
+  }
+}

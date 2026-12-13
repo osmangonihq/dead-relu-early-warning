@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: Early-Warning Detection of Dying ReLU Units in Small Networks
+message: If you use this code or data, please cite the paper above.
+authors:
+  - family-names: Goni
+    given-names: Osman
+    email: osmangoni.hq@gmail.com
+    orcid: https://orcid.org/0009-0003-2400-6802
+    affiliation: School of Computer Science & Technology, Nanjing University of Information Science & Technology
+year: 2027
+type: conference-paper
+license: MIT
